@@ -7,3 +7,4 @@ Implement a GCN/GAT layer to capture spatial dependencies between adjacent roads
 Set up a lightweight streaming layer (Kafka or even a simpler polling scheduler via Airflow) to simulate real-time data arrival and trigger periodic re-inference
 
 
+Set up a lightweight streaming layer (Kafka or even a simpler polling scheduler via Airflow) to simulate real-time data arrival and trigger periodic re-inference
