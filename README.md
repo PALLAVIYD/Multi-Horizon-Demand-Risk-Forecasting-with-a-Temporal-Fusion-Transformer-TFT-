@@ -7,4 +7,3 @@ Implement a GCN/GAT layer to capture spatial dependencies between adjacent roads
 Set up a lightweight streaming layer (Kafka or even a simpler polling scheduler via Airflow) to simulate real-time data arrival and trigger periodic re-inference
 
 Collect or simulate a time-series of congestion/speed values per edge (live API pulls, historical logs, or a physically-reasonable simulation if live data is limited)
-Set up a lightweight streaming layer (Kafka or even a simpler polling scheduler via Airflow) to simulate real-time data arrival and trigger periodic re-inference
