@@ -10,7 +10,6 @@ Uses Google's Temporal Fusion Transformer architecture to forecast a time-depend
 Build the road-network graph from OSM (nodes = intersections, edges = road segments with distance/speed-limit attributes)
 
 Implement a GCN/GAT layer to capture spatial dependencies between adjacent roads + an LSTM/GRU or temporal attention layer to capture time dependencies
-Set up a lightweight streaming layer (Kafka or even a simpler polling scheduler via Airflow) to simulate real-time data arrival and trigger periodic re-inference
 
 evan.shelhamer@ubc.ca
 
