@@ -9,7 +9,6 @@ Set up a lightweight streaming layer (Kafka or even a simpler polling scheduler 
 Uses Google's Temporal Fusion Transformer architecture to forecast a time-dependent quantity (e.g., electricity demand, retail sales, or rainfall/flood-risk levels) multiple steps into the future and future scopes , meanwhile it  explaining which inputs mattered most for each prediction — something plain LSTMs/transformers don't give you.
 Build the road-network graph from OSM (nodes = intersections, edges = road segments with distance/speed-limit attributes)
 
-Implement a GCN/GAT layer to capture spatial dependencies between adjacent roads + an LSTM/GRU or temporal attention layer to capture time dependencies
 
 evan.shelhamer@ubc.ca
 
